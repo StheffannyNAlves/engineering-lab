@@ -8,7 +8,7 @@ Central privada de acompanhamento dos projetos pessoais de engenharia e pesquisa
 | --- | --- | --- |
 | [Dolos](https://github.com/StheffannyNAlves/swd-forensic-extractor) | Fase 2 em desenvolvimento | Validar comunicação SWD e IDCODE |
 | [Argus](https://github.com/StheffannyNAlves/argus) | Arquitetura preliminar; próxima retomada sugerida | Revisar decisões da v0.1 e definir walking skeleton |
-| [TraceForge](https://github.com/StheffannyNAlves/traceforce) | Planejamento | Definir MVP de investigação e persistência |
+| [TraceForge](https://github.com/StheffannyNAlves/traceforge) | Planejamento | Definir MVP de investigação e persistência |
 | [Tiresias](https://github.com/StheffannyNAlves/tiresias) | Arquitetura v2.0, não validada | Levantar requisitos reais de logística |
 | [Themis](https://github.com/StheffannyNAlves/themis) | Especificação inicial, não validada | Revisar segurança e viabilidade do OTA |
 | [BoraMélia](https://github.com/StheffannyNAlves/boramelia-mobilidade) | Documentação de arquitetura inicial | Confirmar situação e requisitos |
