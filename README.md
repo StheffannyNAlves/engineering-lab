@@ -1,6 +1,8 @@
 # Engineering Lab
 
-Central privada de acompanhamento dos projetos pessoais de engenharia e pesquisa. Este repositório não contém as implementações: cada projeto mantém seu próprio repositório e histórico.
+Central pública de acompanhamento dos projetos pessoais de engenharia e pesquisa. Este repositório não contém as implementações: cada projeto mantém seu próprio repositório e histórico.
+
+Acompanhe o progresso no [quadro público Engineering Lab](https://github.com/users/StheffannyNAlves/projects/3). Repositórios ainda privados não ficam acessíveis por meio do quadro.
 
 ## Portfólio pessoal
 
@@ -32,6 +34,6 @@ Central privada de acompanhamento dos projetos pessoais de engenharia e pesquisa
 4. Anexar evidência de testes, medições ou análise aos Issues.
 5. Encerrar tarefas somente quando os critérios forem demonstrados.
 
-Estados sugeridos: backlog, especificação, desenvolvimento, validação e concluído. Issues do laboratório representam acompanhamento transversal; tarefas técnicas vivem nos respectivos projetos. A autora implementa e valida as soluções. Não confundir documentação inicial com produto pronto.
+Fluxo no quadro: Backlog, Research, Ready, In Progress, Blocked, Validation e Done. Issues do laboratório representam acompanhamento transversal; tarefas técnicas vivem nos respectivos projetos. A autora implementa e valida as soluções. Não confundir documentação inicial com produto pronto.
 
 A ordem sugerida (a confirmar) é continuar Dolos, iniciar Argus, seguir com TraceForge e investigar Tiresias e Themis. Sem prazos novos impostos.
