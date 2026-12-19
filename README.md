@@ -9,19 +9,19 @@ Acompanhe o progresso no [quadro público Engineering Lab](https://github.com/us
 | Projeto | Situação inicial (28/11/2026) | Próximo marco |
 | --- | --- | --- |
 | [Dolos](https://github.com/StheffannyNAlves/swd-forensic-extractor) | Fase 2 em desenvolvimento | Validar comunicação SWD e IDCODE |
-| [Argus](https://github.com/StheffannyNAlves/argus) | Arquitetura preliminar; próxima retomada sugerida | Revisar decisões da v0.1 e definir walking skeleton |
-| [TraceForge](https://github.com/StheffannyNAlves/traceforge) | Planejamento | Definir MVP de investigação e persistência |
-| [Tiresias](https://github.com/StheffannyNAlves/tiresias) | Arquitetura v2.0, não validada | Levantar requisitos reais de logística |
-| [Themis](https://github.com/StheffannyNAlves/themis) | Especificação inicial, não validada | Revisar segurança e viabilidade do OTA |
-| [BoraMélia](https://github.com/StheffannyNAlves/boramelia-mobilidade) | Documentação de arquitetura inicial | Confirmar situação e requisitos |
-| [Salvador da Natureza](https://github.com/StheffannyNAlves/salvador-da-natureza) | Proposta/arquitetura; estado a confirmar | Revisar escopo |
-| [Chama Inaugural](https://github.com/StheffannyNAlves/p1-stm32-chama-inaugural) | Proposta histórica | Confirmar interesse e hardware |
+| Argus *(repositório privado)* | Arquitetura preliminar; próxima retomada sugerida | Revisar decisões da v0.1 e definir walking skeleton |
+| TraceForge *(repositório privado)* | Planejamento | Definir MVP de investigação e persistência |
+| Tiresias *(repositório privado)* | Arquitetura v2.0, não validada | Levantar requisitos reais de logística |
+| Themis *(repositório privado)* | Especificação inicial, não validada | Revisar segurança e viabilidade do OTA |
+| BoraMélia *(repositório privado)* | Documentação de arquitetura inicial | Confirmar situação e requisitos |
+| Salvador da Natureza *(repositório privado)* | Proposta/arquitetura; estado a confirmar | Revisar escopo |
+| Chama Inaugural *(repositório privado)* | Proposta histórica | Confirmar interesse e hardware |
 | Cosmo pessoal, MP3 customizado, Guardiã do Silício | Ideias a recuperar | Registrar quando houver decisão de retomada |
 
 ## Fundamentos e trabalhos externos ao laboratório
 
 - [UART bare-metal RP2040](https://github.com/StheffannyNAlves/Uart-baremetal-rp2040): Fase 0 do Dolos, validação registrada.
-- [Embedded C Laboratory](https://github.com/StheffannyNAlves/estudos-c-embedded): estudos de firmware.
+- Embedded C Laboratory *(repositório privado)*: estudos de firmware.
 - [Estruturas de Dados](https://github.com/StheffannyNAlves/estrutura-de-dados), [Forkeazando](https://github.com/StheffannyNAlves/Forkeazando) e [Tetris Terminal](https://github.com/StheffannyNAlves/tetris-terminal): trabalhos acadêmicos.
 - [Cosmo-Robot](https://github.com/StheffannyNAlves/Cosmo-Robot): IEEE RAS, projeto institucional; não é projeto pessoal.
 - IC/PVIC: pesquisa independente, respeitando autoria e orientador.
